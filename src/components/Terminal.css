@@ -1,0 +1,223 @@
+.terminal-section {
+  position: relative;
+}
+
+.ide-window {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header bar styling */
+.ide-header {
+  height: 48px;
+  background: rgba(15, 23, 42, 0.95);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.25rem;
+}
+
+.ide-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot-close { background-color: #ef4444; }
+.dot-minimize { background-color: #f59e0b; }
+.dot-maximize { background-color: #10b981; }
+
+.ide-tabs {
+  display: flex;
+  height: 100%;
+  align-items: flex-end;
+}
+
+.ide-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+  height: 38px;
+  background: var(--bg-color);
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  border: 1px solid var(--border-color);
+  border-bottom: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.tab-icon {
+  font-size: 0.9rem;
+}
+
+.ide-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ide-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.btn-run {
+  background-color: #10b981;
+  border: none;
+  color: white;
+}
+
+.btn-run:hover:not(.disabled) {
+  background-color: #059669;
+  transform: translateY(-1px);
+}
+
+.btn-run.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-reset {
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+
+.btn-reset:hover:not(:disabled) {
+  background-color: var(--border-color);
+  color: var(--text-main);
+}
+
+/* IDE Body Panels */
+.ide-body {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  height: 480px;
+  background: rgba(10, 15, 30, 0.7);
+}
+
+/* Editor Panel styling */
+.editor-panel {
+  display: flex;
+  border-right: 1px solid var(--border-color);
+  padding: 1.25rem 0.5rem;
+  overflow-y: auto;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.line-numbers {
+  display: flex;
+  flex-direction: column;
+  color: rgba(255, 255, 255, 0.2);
+  text-align: right;
+  padding-right: 1.25rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  user-select: none;
+}
+
+.code-content {
+  padding-left: 1.25rem;
+  margin: 0;
+  color: #e2e8f0;
+  white-space: pre-wrap;
+}
+
+/* Syntax Highlighting */
+.keyword { color: #ec4899; font-weight: 600; }     /* Pink annotations/keywords */
+.string { color: #10b981; }                     /* Green strings */
+.class-name { color: #3b82f6; }                 /* Blue classes */
+.method { color: #f59e0b; }                     /* Orange methods */
+.variable { color: #e2e8f0; }                   /* White variables */
+
+/* Terminal Panel styling */
+.terminal-panel {
+  display: flex;
+  flex-direction: column;
+  background: #030712;
+  overflow: hidden;
+}
+
+.terminal-panel-header {
+  height: 38px;
+  background: rgba(15, 23, 42, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.term-icon {
+  color: var(--primary);
+}
+
+.running-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--secondary);
+  border-radius: 50%;
+  animation: float 1s infinite alternate;
+}
+
+.terminal-console {
+  flex-grow: 1;
+  padding: 1.25rem;
+  overflow-y: auto;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: #a7f3d0; /* Soft terminal green */
+  line-height: 1.6;
+  text-align: left;
+}
+
+.console-line {
+  margin-bottom: 0.4rem;
+  word-break: break-all;
+}
+
+.log-info { color: #93c5fd; }
+.log-success { color: #34d399; font-weight: 600; }
+.log-cmd { color: #facc15; }
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .ide-body {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .editor-panel {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+    height: 320px;
+  }
+  .terminal-panel {
+    height: 280px;
+  }
+}
