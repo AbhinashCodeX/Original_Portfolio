@@ -1,16 +1,39 @@
-# React + Vite
+# Personal Portfolio | Abhinash Panigrahi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek, modern, and highly interactive personal portfolio website designed to showcase my software engineering journey, technical skills, and recent projects. Built with a focus on smooth user experience, clean aesthetics, and responsive design.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+*(Insert your live hosting link here - e.g., Vercel, Netlify, or GitHub Pages)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🎨 Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Dynamic Typing Effect:** An eye-catching hero section with a typewriter effect highlighting my core specializations (Full-Stack Developer, Java Engineer, etc.).
+* **Interactive IDE Terminal:** A unique, integrated terminal section allowing users to interactively explore my background or skills using CLI-style commands.
+* **Theme Switching:** Dark mode by default with a built-in light/dark mode toggle to suit user preference.
+* **"Open to Work" Badge:** Highly visible, dynamic status tag directly signaling availability to recruiters.
+* **Fully Responsive:** Smooth layout transitions across mobile, tablet, and ultra-wide desktop monitors.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack & Skills
+
+* **Frontend:** React.js, Tailwind CSS, TypeScript / JavaScript
+* **Backend Frameworks:** Java, Spring Boot (Microservices Architecture)
+* **Hosting/Deployment:** *(e.g., Vercel, AWS, GitHub Pages)*
+
+---
+
+## 📁 Project Structure
+
+```text
+├── public/              # Static assets (images, icons)
+├── src/
+│   ├── components/      # Reusable UI elements (Navbar, Button, Card)
+│   ├── sections/        # Main page sections (Hero, About, Skills, Terminal, Projects)
+│   ├── styles/          # Global styles and Tailwind configurations
+│   ├── App.jsx          # Core application layout
+│   └── main.jsx         # Application entry point
+├── package.json         # Project dependencies and scripts
+└── README.md            # Project documentation
